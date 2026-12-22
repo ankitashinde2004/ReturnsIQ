@@ -18,6 +18,20 @@ ReturnsIQ is an AI-powered return analytics application that helps analyse produ
 - Plotly
 - Google Gemini API
 
+## 📸 Application Screenshots
+
+### Dashboard Overview
+![ReturnsIQ Dashboard](screenshots/dashboard.png)
+
+### AI Root-Cause Analysis
+![Root-Cause Analysis](screenshots/root-cause-analysis.png)
+
+### Executive AI Assistant — Part 1
+![Executive AI Assistant Part 1](screenshots/executive-ai-assistant-1.png)
+
+### Executive AI Assistant — Part 2
+![Executive AI Assistant Part 2](screenshots/executive-ai-assistant-2.png)
+
 ## 📊 Dataset
 
 The project includes a synthetic dataset containing 250 product return records across multiple product categories.

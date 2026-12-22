@@ -198,41 +198,68 @@ st.markdown("---")
 # ==========================================
 # 7. GROUNDED AI ASSISTANT
 # ==========================================
-st.markdown("### 💬 Executive AI Returns Assistant")
 
-if "messages" not in st.session_state:
-    st.session_state.messages = [
-        {"role": "assistant", "content": "Welcome! Ask me anything about your product return patterns or quality metrics."}
-    ]
+# ==========================================
+# 7. GROUNDED AI ASSISTANT
+# ==========================================
+with st.container():
+    st.markdown("### 💬 Executive AI Returns Assistant")
 
-for msg in st.session_state.messages:
-    with st.chat_message(msg["role"]):
-        st.markdown(msg["content"])
+    if "messages" not in st.session_state:
+        st.session_state.messages = [
+            {
+                "role": "assistant",
+                "content": "Welcome! Ask me anything about your product return patterns or quality metrics."
+            }
+        ]
 
-user_input = st.chat_input("Ask a question about your return dataset...")
+    for msg in st.session_state.messages:
+        with st.chat_message(msg["role"]):
+            st.markdown(msg["content"])
 
-if user_input:
-    st.session_state.messages.append({"role": "user", "content": user_input})
-    with st.chat_message("user"):
-        st.markdown(user_input)
+    user_input = st.chat_input(
+        "Ask a question about your return dataset...",
+        key="returns_assistant_chat"
+    )
 
-    if not api_key:
-        with st.chat_message("assistant"):
-            st.warning("Please provide your Gemini API Key in the sidebar to chat.")
-    else:
-        df_context = raw_df.drop(columns=['return_id'], errors='ignore').to_string(index=False)
-        chat_prompt = f"""
-        You are an AI Returns Assistant. Answer strictly using this dataset context:
-        {df_context}
-        
-        Question: {user_input}
-        """
-        with st.chat_message("assistant"):
-            try:
-                client = genai.Client(api_key=api_key)
-                with st.spinner("Analyzing..."):
-                    res = client.models.generate_content(model='gemini-3.5-flash-lite', contents=chat_prompt)
-                    st.markdown(res.text)
-                    st.session_state.messages.append({"role": "assistant", "content": res.text})
-            except Exception as e:
-                st.error(f"Error: {e}")
+    if user_input:
+        st.session_state.messages.append(
+            {"role": "user", "content": user_input}
+        )
+
+        with st.chat_message("user"):
+            st.markdown(user_input)
+
+        if not api_key:
+            with st.chat_message("assistant"):
+                st.warning("Please provide your Gemini API Key in the sidebar to chat.")
+        else:
+            df_context = raw_df.drop(
+                columns=['return_id'], errors='ignore'
+            ).to_string(index=False)
+
+            chat_prompt = f"""
+            You are an AI Returns Assistant. Answer strictly using this dataset context:
+            {df_context}
+
+            Question: {user_input}
+            """
+
+            with st.chat_message("assistant"):
+                try:
+                    client = genai.Client(api_key=api_key)
+
+                    with st.spinner("Analyzing..."):
+                        res = client.models.generate_content(
+                            model='gemini-3.5-flash-lite',
+                            contents=chat_prompt
+                        )
+
+                        st.markdown(res.text)
+
+                        st.session_state.messages.append(
+                            {"role": "assistant", "content": res.text}
+                        )
+
+                except Exception as e:
+                    st.error(f"Error: {e}")
