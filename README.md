@@ -28,7 +28,7 @@ The dataset is generated for demonstration and testing purposes. It does not con
 
 1. Clone this repository:
 
-   `git clone YOUR_GITHUB_REPOSITORY_URL`
+   `git clone https://github.com/ankitashinde2004/ReturnsIQ.git`
 
 2. Navigate to the project folder:
 
