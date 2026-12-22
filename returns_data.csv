@@ -1,0 +1,251 @@
+return_id,order_id,product_id,product_name,category,declared_reason,customer_comment,rating,return_date,item_price
+RET-1001,ORD-5126,P101,UltraFit Running Shoes,Apparel,Wrong Size,"Runs way too small, couldn't fit my feet in.",1,2026-07-06,120.0
+RET-1002,ORD-5217,P101,UltraFit Running Shoes,Apparel,Wrong Size,"Runs way too small, couldn't fit my feet in.",1,2026-08-15,120.0
+RET-1003,ORD-5259,P101,UltraFit Running Shoes,Apparel,Wrong Size,Sizing is completely off. Order a size up.,2,2026-06-30,120.0
+RET-1004,ORD-5360,P105,Smart Fitness Tracker,Electronics,Poor Quality,Screen scratched within hours of normal use.,2,2026-08-23,89.99
+RET-1005,ORD-5143,P102,Wireless Noise-Canceling Headphones,Electronics,Defective,Won't charge even with original cable.,3,2026-08-15,199.99
+RET-1006,ORD-5217,P101,UltraFit Running Shoes,Apparel,Wrong Size,Sizing is completely off. Order a size up.,1,2026-08-29,120.0
+RET-1007,ORD-5053,P102,Wireless Noise-Canceling Headphones,Electronics,Delivery Issue,Box arrived completely crushed.,1,2026-07-14,199.99
+RET-1008,ORD-5310,P101,UltraFit Running Shoes,Apparel,Poor Quality,Sole started peeling off after two days.,1,2026-07-15,120.0
+RET-1009,ORD-5064,P101,UltraFit Running Shoes,Apparel,Wrong Size,"Tight around the toes, very uncomfortable.",4,2026-08-08,120.0
+RET-1010,ORD-5151,P104,Breathable Cotton T-Shirt,Apparel,Poor Quality,Shrank two sizes after the first wash.,3,2026-08-10,25.0
+RET-1011,ORD-5099,P105,Smart Fitness Tracker,Electronics,Wrong Item,Received older gen model instead of latest.,2,2026-08-13,89.99
+RET-1012,ORD-5041,P101,UltraFit Running Shoes,Apparel,Wrong Size,Sizing is completely off. Order a size up.,3,2026-07-08,120.0
+RET-1013,ORD-5233,P101,UltraFit Running Shoes,Apparel,Wrong Size,"Tight around the toes, very uncomfortable.",2,2026-07-06,120.0
+RET-1014,ORD-5182,P103,Ceramic Coffee Mug Set,Home & Kitchen,Damaged Item,Handle was snapped off inside the box.,1,2026-07-18,34.5
+RET-1015,ORD-5326,P103,Ceramic Coffee Mug Set,Home & Kitchen,Damaged Item,Two mugs arrived broken in pieces.,1,2026-08-17,34.5
+RET-1016,ORD-5195,P102,Wireless Noise-Canceling Headphones,Electronics,Delivery Issue,Box arrived completely crushed.,1,2026-07-30,199.99
+RET-1017,ORD-5167,P105,Smart Fitness Tracker,Electronics,Poor Quality,Screen scratched within hours of normal use.,3,2026-08-27,89.99
+RET-1018,ORD-5413,P101,UltraFit Running Shoes,Apparel,Wrong Size,Sizing is completely off. Order a size up.,1,2026-06-05,120.0
+RET-1019,ORD-5468,P103,Ceramic Coffee Mug Set,Home & Kitchen,Damaged Item,Two mugs arrived broken in pieces.,3,2026-06-28,34.5
+RET-1020,ORD-5256,P103,Ceramic Coffee Mug Set,Home & Kitchen,Damaged Item,Handle was snapped off inside the box.,1,2026-08-23,34.5
+RET-1021,ORD-5072,P104,Breathable Cotton T-Shirt,Apparel,Color Mismatch,"Ordered black, received dark grey.",1,2026-07-04,25.0
+RET-1022,ORD-5220,P105,Smart Fitness Tracker,Electronics,Wrong Item,Received older gen model instead of latest.,3,2026-08-14,89.99
+RET-1023,ORD-5071,P104,Breathable Cotton T-Shirt,Apparel,Wrong Size,Sleeves are way too loose.,2,2026-06-29,25.0
+RET-1024,ORD-5079,P101,UltraFit Running Shoes,Apparel,Wrong Size,"Runs way too small, couldn't fit my feet in.",2,2026-06-15,120.0
+RET-1025,ORD-5196,P104,Breathable Cotton T-Shirt,Apparel,Poor Quality,Shrank two sizes after the first wash.,2,2026-07-20,25.0
+RET-1026,ORD-5441,P104,Breathable Cotton T-Shirt,Apparel,Wrong Size,Sleeves are way too loose.,3,2026-08-10,25.0
+RET-1027,ORD-5175,P101,UltraFit Running Shoes,Apparel,Poor Quality,Sole started peeling off after two days.,1,2026-08-22,120.0
+RET-1028,ORD-5002,P104,Breathable Cotton T-Shirt,Apparel,Color Mismatch,"Ordered black, received dark grey.",4,2026-07-29,25.0
+RET-1029,ORD-5468,P103,Ceramic Coffee Mug Set,Home & Kitchen,Damaged Item,Handle was snapped off inside the box.,1,2026-08-04,34.5
+RET-1030,ORD-5192,P103,Ceramic Coffee Mug Set,Home & Kitchen,Damaged Item,Handle was snapped off inside the box.,2,2026-06-20,34.5
+RET-1031,ORD-5166,P105,Smart Fitness Tracker,Electronics,Defective,Heart rate sensor gives wildly incorrect readings.,1,2026-08-16,89.99
+RET-1032,ORD-5123,P101,UltraFit Running Shoes,Apparel,Poor Quality,Sole started peeling off after two days.,1,2026-07-10,120.0
+RET-1033,ORD-5375,P105,Smart Fitness Tracker,Electronics,Defective,Heart rate sensor gives wildly incorrect readings.,1,2026-06-11,89.99
+RET-1034,ORD-5338,P101,UltraFit Running Shoes,Apparel,Wrong Size,Sizing is completely off. Order a size up.,1,2026-06-17,120.0
+RET-1035,ORD-5271,P105,Smart Fitness Tracker,Electronics,Poor Quality,Screen scratched within hours of normal use.,3,2026-07-04,89.99
+RET-1036,ORD-5387,P104,Breathable Cotton T-Shirt,Apparel,Color Mismatch,"Ordered black, received dark grey.",2,2026-08-09,25.0
+RET-1037,ORD-5344,P102,Wireless Noise-Canceling Headphones,Electronics,Poor Quality,Bluetooth keeps disconnecting constantly.,2,2026-07-22,199.99
+RET-1038,ORD-5127,P104,Breathable Cotton T-Shirt,Apparel,Changed Mind,Didn't like how it looked on me.,1,2026-06-16,25.0
+RET-1039,ORD-5284,P103,Ceramic Coffee Mug Set,Home & Kitchen,Damaged Item,Two mugs arrived broken in pieces.,1,2026-08-15,34.5
+RET-1040,ORD-5363,P102,Wireless Noise-Canceling Headphones,Electronics,Defective,Right earbud stopped working on day 3.,2,2026-06-10,199.99
+RET-1041,ORD-5441,P102,Wireless Noise-Canceling Headphones,Electronics,Defective,Right earbud stopped working on day 3.,1,2026-06-05,199.99
+RET-1042,ORD-5343,P105,Smart Fitness Tracker,Electronics,Poor Quality,Screen scratched within hours of normal use.,1,2026-07-06,89.99
+RET-1043,ORD-5296,P105,Smart Fitness Tracker,Electronics,Poor Quality,Screen scratched within hours of normal use.,1,2026-08-13,89.99
+RET-1044,ORD-5049,P104,Breathable Cotton T-Shirt,Apparel,Changed Mind,Didn't like how it looked on me.,1,2026-06-25,25.0
+RET-1045,ORD-5211,P104,Breathable Cotton T-Shirt,Apparel,Wrong Size,Sleeves are way too loose.,1,2026-07-25,25.0
+RET-1046,ORD-5207,P101,UltraFit Running Shoes,Apparel,Wrong Size,"Runs way too small, couldn't fit my feet in.",2,2026-06-08,120.0
+RET-1047,ORD-5098,P101,UltraFit Running Shoes,Apparel,Wrong Size,Sizing is completely off. Order a size up.,2,2026-06-25,120.0
+RET-1048,ORD-5143,P102,Wireless Noise-Canceling Headphones,Electronics,Defective,Won't charge even with original cable.,1,2026-06-24,199.99
+RET-1049,ORD-5051,P101,UltraFit Running Shoes,Apparel,Wrong Size,"Tight around the toes, very uncomfortable.",1,2026-08-10,120.0
+RET-1050,ORD-5475,P105,Smart Fitness Tracker,Electronics,Defective,Heart rate sensor gives wildly incorrect readings.,2,2026-06-12,89.99
+RET-1051,ORD-5249,P102,Wireless Noise-Canceling Headphones,Electronics,Delivery Issue,Box arrived completely crushed.,1,2026-07-23,199.99
+RET-1052,ORD-5195,P104,Breathable Cotton T-Shirt,Apparel,Poor Quality,Shrank two sizes after the first wash.,1,2026-06-22,25.0
+RET-1053,ORD-5147,P104,Breathable Cotton T-Shirt,Apparel,Wrong Size,Sleeves are way too loose.,1,2026-07-29,25.0
+RET-1054,ORD-5098,P105,Smart Fitness Tracker,Electronics,Defective,App refuses to sync with Android phones.,1,2026-06-20,89.99
+RET-1055,ORD-5030,P101,UltraFit Running Shoes,Apparel,Wrong Size,"Runs way too small, couldn't fit my feet in.",1,2026-07-11,120.0
+RET-1056,ORD-5492,P104,Breathable Cotton T-Shirt,Apparel,Color Mismatch,"Ordered black, received dark grey.",2,2026-06-08,25.0
+RET-1057,ORD-5035,P102,Wireless Noise-Canceling Headphones,Electronics,Defective,Right earbud stopped working on day 3.,2,2026-08-16,199.99
+RET-1058,ORD-5483,P102,Wireless Noise-Canceling Headphones,Electronics,Defective,Won't charge even with original cable.,3,2026-06-16,199.99
+RET-1059,ORD-5042,P102,Wireless Noise-Canceling Headphones,Electronics,Defective,Right earbud stopped working on day 3.,1,2026-08-19,199.99
+RET-1060,ORD-5105,P105,Smart Fitness Tracker,Electronics,Wrong Item,Received older gen model instead of latest.,2,2026-07-04,89.99
+RET-1061,ORD-5203,P103,Ceramic Coffee Mug Set,Home & Kitchen,Damaged Item,Handle was snapped off inside the box.,1,2026-07-04,34.5
+RET-1062,ORD-5476,P103,Ceramic Coffee Mug Set,Home & Kitchen,Damaged Item,"Inadequate bubble wrap, shattered product.",2,2026-07-11,34.5
+RET-1063,ORD-5319,P101,UltraFit Running Shoes,Apparel,Wrong Size,"Runs way too small, couldn't fit my feet in.",4,2026-07-29,120.0
+RET-1064,ORD-5110,P101,UltraFit Running Shoes,Apparel,Wrong Size,"Runs way too small, couldn't fit my feet in.",2,2026-08-08,120.0
+RET-1065,ORD-5451,P102,Wireless Noise-Canceling Headphones,Electronics,Poor Quality,Bluetooth keeps disconnecting constantly.,1,2026-06-09,199.99
+RET-1066,ORD-5427,P103,Ceramic Coffee Mug Set,Home & Kitchen,Damaged Item,Handle was snapped off inside the box.,2,2026-07-27,34.5
+RET-1067,ORD-5419,P103,Ceramic Coffee Mug Set,Home & Kitchen,Damaged Item,Two mugs arrived broken in pieces.,2,2026-08-25,34.5
+RET-1068,ORD-5060,P101,UltraFit Running Shoes,Apparel,Wrong Size,Sizing is completely off. Order a size up.,3,2026-07-04,120.0
+RET-1069,ORD-5145,P105,Smart Fitness Tracker,Electronics,Poor Quality,Screen scratched within hours of normal use.,2,2026-07-05,89.99
+RET-1070,ORD-5325,P103,Ceramic Coffee Mug Set,Home & Kitchen,Damaged Item,Handle was snapped off inside the box.,3,2026-08-27,34.5
+RET-1071,ORD-5464,P105,Smart Fitness Tracker,Electronics,Defective,App refuses to sync with Android phones.,3,2026-07-03,89.99
+RET-1072,ORD-5217,P101,UltraFit Running Shoes,Apparel,Wrong Size,"Runs way too small, couldn't fit my feet in.",3,2026-08-21,120.0
+RET-1073,ORD-5395,P101,UltraFit Running Shoes,Apparel,Wrong Size,"Runs way too small, couldn't fit my feet in.",1,2026-07-13,120.0
+RET-1074,ORD-5283,P103,Ceramic Coffee Mug Set,Home & Kitchen,Damaged Item,Handle was snapped off inside the box.,2,2026-07-27,34.5
+RET-1075,ORD-5039,P105,Smart Fitness Tracker,Electronics,Defective,Heart rate sensor gives wildly incorrect readings.,3,2026-06-15,89.99
+RET-1076,ORD-5299,P102,Wireless Noise-Canceling Headphones,Electronics,Defective,Right earbud stopped working on day 3.,2,2026-07-18,199.99
+RET-1077,ORD-5158,P104,Breathable Cotton T-Shirt,Apparel,Color Mismatch,"Ordered black, received dark grey.",1,2026-06-06,25.0
+RET-1078,ORD-5350,P101,UltraFit Running Shoes,Apparel,Poor Quality,Sole started peeling off after two days.,1,2026-06-27,120.0
+RET-1079,ORD-5453,P101,UltraFit Running Shoes,Apparel,Poor Quality,Sole started peeling off after two days.,3,2026-08-11,120.0
+RET-1080,ORD-5443,P105,Smart Fitness Tracker,Electronics,Poor Quality,Screen scratched within hours of normal use.,1,2026-07-01,89.99
+RET-1081,ORD-5092,P102,Wireless Noise-Canceling Headphones,Electronics,Defective,Won't charge even with original cable.,2,2026-06-04,199.99
+RET-1082,ORD-5443,P103,Ceramic Coffee Mug Set,Home & Kitchen,Damaged Item,"Inadequate bubble wrap, shattered product.",2,2026-08-25,34.5
+RET-1083,ORD-5404,P102,Wireless Noise-Canceling Headphones,Electronics,Poor Quality,Bluetooth keeps disconnecting constantly.,2,2026-06-21,199.99
+RET-1084,ORD-5114,P104,Breathable Cotton T-Shirt,Apparel,Poor Quality,Shrank two sizes after the first wash.,1,2026-07-31,25.0
+RET-1085,ORD-5421,P104,Breathable Cotton T-Shirt,Apparel,Wrong Size,Sleeves are way too loose.,2,2026-07-10,25.0
+RET-1086,ORD-5338,P102,Wireless Noise-Canceling Headphones,Electronics,Delivery Issue,Box arrived completely crushed.,1,2026-06-04,199.99
+RET-1087,ORD-5496,P103,Ceramic Coffee Mug Set,Home & Kitchen,Color Mismatch,Color is far lighter than shown in photos.,2,2026-06-09,34.5
+RET-1088,ORD-5432,P103,Ceramic Coffee Mug Set,Home & Kitchen,Damaged Item,"Inadequate bubble wrap, shattered product.",2,2026-08-26,34.5
+RET-1089,ORD-5092,P101,UltraFit Running Shoes,Apparel,Wrong Size,"Runs way too small, couldn't fit my feet in.",2,2026-07-04,120.0
+RET-1090,ORD-5306,P103,Ceramic Coffee Mug Set,Home & Kitchen,Damaged Item,Two mugs arrived broken in pieces.,1,2026-06-14,34.5
+RET-1091,ORD-5262,P103,Ceramic Coffee Mug Set,Home & Kitchen,Damaged Item,"Inadequate bubble wrap, shattered product.",1,2026-08-17,34.5
+RET-1092,ORD-5023,P105,Smart Fitness Tracker,Electronics,Poor Quality,Screen scratched within hours of normal use.,2,2026-07-03,89.99
+RET-1093,ORD-5221,P101,UltraFit Running Shoes,Apparel,Wrong Size,Sizing is completely off. Order a size up.,1,2026-07-17,120.0
+RET-1094,ORD-5435,P103,Ceramic Coffee Mug Set,Home & Kitchen,Color Mismatch,Color is far lighter than shown in photos.,1,2026-08-24,34.5
+RET-1095,ORD-5210,P103,Ceramic Coffee Mug Set,Home & Kitchen,Color Mismatch,Color is far lighter than shown in photos.,1,2026-08-25,34.5
+RET-1096,ORD-5216,P103,Ceramic Coffee Mug Set,Home & Kitchen,Damaged Item,Handle was snapped off inside the box.,2,2026-06-25,34.5
+RET-1097,ORD-5292,P104,Breathable Cotton T-Shirt,Apparel,Color Mismatch,"Ordered black, received dark grey.",1,2026-08-18,25.0
+RET-1098,ORD-5147,P105,Smart Fitness Tracker,Electronics,Defective,Heart rate sensor gives wildly incorrect readings.,1,2026-07-09,89.99
+RET-1099,ORD-5227,P105,Smart Fitness Tracker,Electronics,Wrong Item,Received older gen model instead of latest.,1,2026-07-30,89.99
+RET-1100,ORD-5338,P102,Wireless Noise-Canceling Headphones,Electronics,Defective,Won't charge even with original cable.,1,2026-06-22,199.99
+RET-1101,ORD-5420,P105,Smart Fitness Tracker,Electronics,Wrong Item,Received older gen model instead of latest.,4,2026-06-12,89.99
+RET-1102,ORD-5413,P102,Wireless Noise-Canceling Headphones,Electronics,Poor Quality,Bluetooth keeps disconnecting constantly.,1,2026-06-29,199.99
+RET-1103,ORD-5244,P101,UltraFit Running Shoes,Apparel,Wrong Size,"Runs way too small, couldn't fit my feet in.",2,2026-07-02,120.0
+RET-1104,ORD-5454,P101,UltraFit Running Shoes,Apparel,Wrong Size,"Tight around the toes, very uncomfortable.",2,2026-07-24,120.0
+RET-1105,ORD-5205,P102,Wireless Noise-Canceling Headphones,Electronics,Defective,Won't charge even with original cable.,1,2026-08-03,199.99
+RET-1106,ORD-5113,P101,UltraFit Running Shoes,Apparel,Wrong Size,"Runs way too small, couldn't fit my feet in.",1,2026-07-25,120.0
+RET-1107,ORD-5286,P105,Smart Fitness Tracker,Electronics,Defective,App refuses to sync with Android phones.,1,2026-06-07,89.99
+RET-1108,ORD-5411,P101,UltraFit Running Shoes,Apparel,Wrong Size,"Tight around the toes, very uncomfortable.",1,2026-06-18,120.0
+RET-1109,ORD-5314,P105,Smart Fitness Tracker,Electronics,Wrong Item,Received older gen model instead of latest.,3,2026-07-27,89.99
+RET-1110,ORD-5229,P105,Smart Fitness Tracker,Electronics,Defective,App refuses to sync with Android phones.,3,2026-08-10,89.99
+RET-1111,ORD-5385,P104,Breathable Cotton T-Shirt,Apparel,Changed Mind,Didn't like how it looked on me.,1,2026-07-04,25.0
+RET-1112,ORD-5123,P103,Ceramic Coffee Mug Set,Home & Kitchen,Damaged Item,"Inadequate bubble wrap, shattered product.",1,2026-08-20,34.5
+RET-1113,ORD-5140,P101,UltraFit Running Shoes,Apparel,Poor Quality,Sole started peeling off after two days.,1,2026-07-01,120.0
+RET-1114,ORD-5078,P105,Smart Fitness Tracker,Electronics,Defective,Heart rate sensor gives wildly incorrect readings.,1,2026-06-18,89.99
+RET-1115,ORD-5213,P102,Wireless Noise-Canceling Headphones,Electronics,Delivery Issue,Box arrived completely crushed.,1,2026-06-09,199.99
+RET-1116,ORD-5032,P105,Smart Fitness Tracker,Electronics,Defective,App refuses to sync with Android phones.,1,2026-07-24,89.99
+RET-1117,ORD-5485,P104,Breathable Cotton T-Shirt,Apparel,Changed Mind,Didn't like how it looked on me.,2,2026-08-14,25.0
+RET-1118,ORD-5004,P105,Smart Fitness Tracker,Electronics,Defective,App refuses to sync with Android phones.,3,2026-08-01,89.99
+RET-1119,ORD-5276,P103,Ceramic Coffee Mug Set,Home & Kitchen,Damaged Item,"Inadequate bubble wrap, shattered product.",2,2026-07-24,34.5
+RET-1120,ORD-5113,P105,Smart Fitness Tracker,Electronics,Poor Quality,Screen scratched within hours of normal use.,1,2026-08-02,89.99
+RET-1121,ORD-5173,P104,Breathable Cotton T-Shirt,Apparel,Poor Quality,Shrank two sizes after the first wash.,2,2026-07-20,25.0
+RET-1122,ORD-5471,P104,Breathable Cotton T-Shirt,Apparel,Color Mismatch,"Ordered black, received dark grey.",1,2026-07-30,25.0
+RET-1123,ORD-5304,P105,Smart Fitness Tracker,Electronics,Defective,Heart rate sensor gives wildly incorrect readings.,2,2026-07-21,89.99
+RET-1124,ORD-5220,P101,UltraFit Running Shoes,Apparel,Wrong Size,"Runs way too small, couldn't fit my feet in.",1,2026-08-22,120.0
+RET-1125,ORD-5134,P104,Breathable Cotton T-Shirt,Apparel,Color Mismatch,"Ordered black, received dark grey.",1,2026-06-07,25.0
+RET-1126,ORD-5173,P102,Wireless Noise-Canceling Headphones,Electronics,Defective,Won't charge even with original cable.,2,2026-07-12,199.99
+RET-1127,ORD-5130,P104,Breathable Cotton T-Shirt,Apparel,Wrong Size,Sleeves are way too loose.,3,2026-07-24,25.0
+RET-1128,ORD-5027,P104,Breathable Cotton T-Shirt,Apparel,Poor Quality,Shrank two sizes after the first wash.,4,2026-08-09,25.0
+RET-1129,ORD-5036,P103,Ceramic Coffee Mug Set,Home & Kitchen,Damaged Item,Handle was snapped off inside the box.,2,2026-08-23,34.5
+RET-1130,ORD-5103,P101,UltraFit Running Shoes,Apparel,Wrong Size,"Runs way too small, couldn't fit my feet in.",3,2026-07-02,120.0
+RET-1131,ORD-5065,P105,Smart Fitness Tracker,Electronics,Poor Quality,Screen scratched within hours of normal use.,1,2026-07-01,89.99
+RET-1132,ORD-5359,P101,UltraFit Running Shoes,Apparel,Wrong Size,Sizing is completely off. Order a size up.,1,2026-07-30,120.0
+RET-1133,ORD-5311,P103,Ceramic Coffee Mug Set,Home & Kitchen,Damaged Item,Handle was snapped off inside the box.,4,2026-08-17,34.5
+RET-1134,ORD-5056,P101,UltraFit Running Shoes,Apparel,Wrong Size,Sizing is completely off. Order a size up.,2,2026-07-10,120.0
+RET-1135,ORD-5483,P103,Ceramic Coffee Mug Set,Home & Kitchen,Damaged Item,"Inadequate bubble wrap, shattered product.",2,2026-07-21,34.5
+RET-1136,ORD-5357,P101,UltraFit Running Shoes,Apparel,Wrong Size,Sizing is completely off. Order a size up.,2,2026-06-14,120.0
+RET-1137,ORD-5401,P105,Smart Fitness Tracker,Electronics,Defective,Heart rate sensor gives wildly incorrect readings.,1,2026-08-12,89.99
+RET-1138,ORD-5190,P105,Smart Fitness Tracker,Electronics,Defective,App refuses to sync with Android phones.,1,2026-08-24,89.99
+RET-1139,ORD-5422,P103,Ceramic Coffee Mug Set,Home & Kitchen,Damaged Item,Two mugs arrived broken in pieces.,1,2026-07-24,34.5
+RET-1140,ORD-5457,P104,Breathable Cotton T-Shirt,Apparel,Wrong Size,Sleeves are way too loose.,3,2026-08-21,25.0
+RET-1141,ORD-5376,P102,Wireless Noise-Canceling Headphones,Electronics,Defective,Won't charge even with original cable.,2,2026-06-23,199.99
+RET-1142,ORD-5224,P103,Ceramic Coffee Mug Set,Home & Kitchen,Damaged Item,"Inadequate bubble wrap, shattered product.",3,2026-07-30,34.5
+RET-1143,ORD-5437,P105,Smart Fitness Tracker,Electronics,Wrong Item,Received older gen model instead of latest.,1,2026-07-12,89.99
+RET-1144,ORD-5125,P101,UltraFit Running Shoes,Apparel,Poor Quality,Sole started peeling off after two days.,2,2026-07-28,120.0
+RET-1145,ORD-5015,P105,Smart Fitness Tracker,Electronics,Defective,App refuses to sync with Android phones.,1,2026-07-14,89.99
+RET-1146,ORD-5109,P103,Ceramic Coffee Mug Set,Home & Kitchen,Damaged Item,Handle was snapped off inside the box.,1,2026-08-02,34.5
+RET-1147,ORD-5451,P103,Ceramic Coffee Mug Set,Home & Kitchen,Color Mismatch,Color is far lighter than shown in photos.,2,2026-07-06,34.5
+RET-1148,ORD-5486,P103,Ceramic Coffee Mug Set,Home & Kitchen,Damaged Item,Two mugs arrived broken in pieces.,1,2026-08-06,34.5
+RET-1149,ORD-5285,P102,Wireless Noise-Canceling Headphones,Electronics,Defective,Won't charge even with original cable.,2,2026-08-02,199.99
+RET-1150,ORD-5406,P104,Breathable Cotton T-Shirt,Apparel,Changed Mind,Didn't like how it looked on me.,1,2026-07-28,25.0
+RET-1151,ORD-5355,P103,Ceramic Coffee Mug Set,Home & Kitchen,Damaged Item,Handle was snapped off inside the box.,1,2026-07-22,34.5
+RET-1152,ORD-5284,P105,Smart Fitness Tracker,Electronics,Wrong Item,Received older gen model instead of latest.,2,2026-07-31,89.99
+RET-1153,ORD-5360,P104,Breathable Cotton T-Shirt,Apparel,Wrong Size,Sleeves are way too loose.,1,2026-07-16,25.0
+RET-1154,ORD-5062,P103,Ceramic Coffee Mug Set,Home & Kitchen,Color Mismatch,Color is far lighter than shown in photos.,2,2026-06-30,34.5
+RET-1155,ORD-5487,P103,Ceramic Coffee Mug Set,Home & Kitchen,Damaged Item,Two mugs arrived broken in pieces.,2,2026-08-08,34.5
+RET-1156,ORD-5379,P102,Wireless Noise-Canceling Headphones,Electronics,Delivery Issue,Box arrived completely crushed.,1,2026-06-28,199.99
+RET-1157,ORD-5427,P105,Smart Fitness Tracker,Electronics,Wrong Item,Received older gen model instead of latest.,1,2026-06-13,89.99
+RET-1158,ORD-5155,P102,Wireless Noise-Canceling Headphones,Electronics,Poor Quality,Bluetooth keeps disconnecting constantly.,1,2026-06-23,199.99
+RET-1159,ORD-5024,P105,Smart Fitness Tracker,Electronics,Poor Quality,Screen scratched within hours of normal use.,4,2026-07-06,89.99
+RET-1160,ORD-5484,P105,Smart Fitness Tracker,Electronics,Wrong Item,Received older gen model instead of latest.,1,2026-08-29,89.99
+RET-1161,ORD-5294,P104,Breathable Cotton T-Shirt,Apparel,Poor Quality,Shrank two sizes after the first wash.,1,2026-06-02,25.0
+RET-1162,ORD-5095,P104,Breathable Cotton T-Shirt,Apparel,Changed Mind,Didn't like how it looked on me.,4,2026-07-14,25.0
+RET-1163,ORD-5421,P103,Ceramic Coffee Mug Set,Home & Kitchen,Damaged Item,"Inadequate bubble wrap, shattered product.",1,2026-06-15,34.5
+RET-1164,ORD-5323,P104,Breathable Cotton T-Shirt,Apparel,Poor Quality,Shrank two sizes after the first wash.,2,2026-08-13,25.0
+RET-1165,ORD-5486,P102,Wireless Noise-Canceling Headphones,Electronics,Delivery Issue,Box arrived completely crushed.,1,2026-08-12,199.99
+RET-1166,ORD-5392,P102,Wireless Noise-Canceling Headphones,Electronics,Defective,Right earbud stopped working on day 3.,1,2026-08-11,199.99
+RET-1167,ORD-5195,P105,Smart Fitness Tracker,Electronics,Poor Quality,Screen scratched within hours of normal use.,1,2026-08-06,89.99
+RET-1168,ORD-5220,P104,Breathable Cotton T-Shirt,Apparel,Wrong Size,Sleeves are way too loose.,1,2026-08-15,25.0
+RET-1169,ORD-5492,P105,Smart Fitness Tracker,Electronics,Defective,Heart rate sensor gives wildly incorrect readings.,2,2026-08-18,89.99
+RET-1170,ORD-5339,P102,Wireless Noise-Canceling Headphones,Electronics,Delivery Issue,Box arrived completely crushed.,1,2026-07-04,199.99
+RET-1171,ORD-5039,P102,Wireless Noise-Canceling Headphones,Electronics,Delivery Issue,Box arrived completely crushed.,1,2026-08-10,199.99
+RET-1172,ORD-5305,P104,Breathable Cotton T-Shirt,Apparel,Changed Mind,Didn't like how it looked on me.,1,2026-08-28,25.0
+RET-1173,ORD-5362,P101,UltraFit Running Shoes,Apparel,Wrong Size,Sizing is completely off. Order a size up.,1,2026-07-07,120.0
+RET-1174,ORD-5120,P104,Breathable Cotton T-Shirt,Apparel,Poor Quality,Shrank two sizes after the first wash.,3,2026-08-27,25.0
+RET-1175,ORD-5059,P105,Smart Fitness Tracker,Electronics,Poor Quality,Screen scratched within hours of normal use.,2,2026-07-25,89.99
+RET-1176,ORD-5037,P102,Wireless Noise-Canceling Headphones,Electronics,Poor Quality,Bluetooth keeps disconnecting constantly.,1,2026-06-19,199.99
+RET-1177,ORD-5064,P103,Ceramic Coffee Mug Set,Home & Kitchen,Color Mismatch,Color is far lighter than shown in photos.,1,2026-07-27,34.5
+RET-1178,ORD-5257,P103,Ceramic Coffee Mug Set,Home & Kitchen,Damaged Item,"Inadequate bubble wrap, shattered product.",2,2026-07-05,34.5
+RET-1179,ORD-5021,P104,Breathable Cotton T-Shirt,Apparel,Poor Quality,Shrank two sizes after the first wash.,3,2026-08-16,25.0
+RET-1180,ORD-5047,P103,Ceramic Coffee Mug Set,Home & Kitchen,Color Mismatch,Color is far lighter than shown in photos.,1,2026-06-04,34.5
+RET-1181,ORD-5421,P105,Smart Fitness Tracker,Electronics,Defective,Heart rate sensor gives wildly incorrect readings.,1,2026-08-26,89.99
+RET-1182,ORD-5266,P101,UltraFit Running Shoes,Apparel,Wrong Size,Sizing is completely off. Order a size up.,2,2026-07-31,120.0
+RET-1183,ORD-5224,P103,Ceramic Coffee Mug Set,Home & Kitchen,Damaged Item,Handle was snapped off inside the box.,2,2026-08-14,34.5
+RET-1184,ORD-5179,P104,Breathable Cotton T-Shirt,Apparel,Poor Quality,Shrank two sizes after the first wash.,1,2026-07-31,25.0
+RET-1185,ORD-5169,P103,Ceramic Coffee Mug Set,Home & Kitchen,Damaged Item,Two mugs arrived broken in pieces.,1,2026-06-21,34.5
+RET-1186,ORD-5484,P104,Breathable Cotton T-Shirt,Apparel,Wrong Size,Sleeves are way too loose.,1,2026-08-24,25.0
+RET-1187,ORD-5046,P105,Smart Fitness Tracker,Electronics,Defective,Heart rate sensor gives wildly incorrect readings.,1,2026-07-29,89.99
+RET-1188,ORD-5443,P103,Ceramic Coffee Mug Set,Home & Kitchen,Damaged Item,Two mugs arrived broken in pieces.,2,2026-07-22,34.5
+RET-1189,ORD-5028,P101,UltraFit Running Shoes,Apparel,Wrong Size,"Tight around the toes, very uncomfortable.",1,2026-07-23,120.0
+RET-1190,ORD-5227,P103,Ceramic Coffee Mug Set,Home & Kitchen,Damaged Item,"Inadequate bubble wrap, shattered product.",2,2026-08-20,34.5
+RET-1191,ORD-5068,P102,Wireless Noise-Canceling Headphones,Electronics,Poor Quality,Bluetooth keeps disconnecting constantly.,3,2026-08-10,199.99
+RET-1192,ORD-5015,P104,Breathable Cotton T-Shirt,Apparel,Changed Mind,Didn't like how it looked on me.,4,2026-06-16,25.0
+RET-1193,ORD-5160,P105,Smart Fitness Tracker,Electronics,Poor Quality,Screen scratched within hours of normal use.,2,2026-06-21,89.99
+RET-1194,ORD-5116,P105,Smart Fitness Tracker,Electronics,Defective,App refuses to sync with Android phones.,4,2026-06-12,89.99
+RET-1195,ORD-5332,P101,UltraFit Running Shoes,Apparel,Wrong Size,"Tight around the toes, very uncomfortable.",3,2026-06-16,120.0
+RET-1196,ORD-5362,P104,Breathable Cotton T-Shirt,Apparel,Wrong Size,Sleeves are way too loose.,1,2026-08-05,25.0
+RET-1197,ORD-5234,P104,Breathable Cotton T-Shirt,Apparel,Changed Mind,Didn't like how it looked on me.,2,2026-07-02,25.0
+RET-1198,ORD-5261,P104,Breathable Cotton T-Shirt,Apparel,Color Mismatch,"Ordered black, received dark grey.",2,2026-08-16,25.0
+RET-1199,ORD-5396,P102,Wireless Noise-Canceling Headphones,Electronics,Defective,Right earbud stopped working on day 3.,2,2026-07-06,199.99
+RET-1200,ORD-5137,P104,Breathable Cotton T-Shirt,Apparel,Wrong Size,Sleeves are way too loose.,3,2026-08-04,25.0
+RET-1201,ORD-5297,P103,Ceramic Coffee Mug Set,Home & Kitchen,Color Mismatch,Color is far lighter than shown in photos.,4,2026-08-15,34.5
+RET-1202,ORD-5276,P104,Breathable Cotton T-Shirt,Apparel,Color Mismatch,"Ordered black, received dark grey.",1,2026-07-28,25.0
+RET-1203,ORD-5478,P103,Ceramic Coffee Mug Set,Home & Kitchen,Damaged Item,"Inadequate bubble wrap, shattered product.",1,2026-07-29,34.5
+RET-1204,ORD-5197,P102,Wireless Noise-Canceling Headphones,Electronics,Delivery Issue,Box arrived completely crushed.,1,2026-08-13,199.99
+RET-1205,ORD-5382,P104,Breathable Cotton T-Shirt,Apparel,Poor Quality,Shrank two sizes after the first wash.,1,2026-07-11,25.0
+RET-1206,ORD-5406,P104,Breathable Cotton T-Shirt,Apparel,Changed Mind,Didn't like how it looked on me.,3,2026-08-24,25.0
+RET-1207,ORD-5065,P102,Wireless Noise-Canceling Headphones,Electronics,Defective,Won't charge even with original cable.,2,2026-06-05,199.99
+RET-1208,ORD-5448,P105,Smart Fitness Tracker,Electronics,Wrong Item,Received older gen model instead of latest.,3,2026-06-13,89.99
+RET-1209,ORD-5370,P101,UltraFit Running Shoes,Apparel,Wrong Size,"Tight around the toes, very uncomfortable.",1,2026-06-02,120.0
+RET-1210,ORD-5401,P102,Wireless Noise-Canceling Headphones,Electronics,Defective,Right earbud stopped working on day 3.,4,2026-07-31,199.99
+RET-1211,ORD-5042,P103,Ceramic Coffee Mug Set,Home & Kitchen,Damaged Item,"Inadequate bubble wrap, shattered product.",3,2026-08-23,34.5
+RET-1212,ORD-5321,P105,Smart Fitness Tracker,Electronics,Defective,App refuses to sync with Android phones.,2,2026-07-11,89.99
+RET-1213,ORD-5036,P104,Breathable Cotton T-Shirt,Apparel,Poor Quality,Shrank two sizes after the first wash.,1,2026-08-19,25.0
+RET-1214,ORD-5223,P103,Ceramic Coffee Mug Set,Home & Kitchen,Damaged Item,Handle was snapped off inside the box.,4,2026-06-12,34.5
+RET-1215,ORD-5356,P101,UltraFit Running Shoes,Apparel,Wrong Size,"Tight around the toes, very uncomfortable.",1,2026-06-22,120.0
+RET-1216,ORD-5408,P101,UltraFit Running Shoes,Apparel,Wrong Size,"Runs way too small, couldn't fit my feet in.",1,2026-07-12,120.0
+RET-1217,ORD-5075,P103,Ceramic Coffee Mug Set,Home & Kitchen,Color Mismatch,Color is far lighter than shown in photos.,1,2026-07-26,34.5
+RET-1218,ORD-5090,P104,Breathable Cotton T-Shirt,Apparel,Color Mismatch,"Ordered black, received dark grey.",1,2026-06-22,25.0
+RET-1219,ORD-5468,P104,Breathable Cotton T-Shirt,Apparel,Color Mismatch,"Ordered black, received dark grey.",2,2026-08-03,25.0
+RET-1220,ORD-5131,P102,Wireless Noise-Canceling Headphones,Electronics,Defective,Won't charge even with original cable.,1,2026-08-21,199.99
+RET-1221,ORD-5347,P101,UltraFit Running Shoes,Apparel,Wrong Size,"Tight around the toes, very uncomfortable.",2,2026-07-07,120.0
+RET-1222,ORD-5301,P101,UltraFit Running Shoes,Apparel,Wrong Size,"Tight around the toes, very uncomfortable.",1,2026-07-15,120.0
+RET-1223,ORD-5433,P104,Breathable Cotton T-Shirt,Apparel,Wrong Size,Sleeves are way too loose.,1,2026-07-29,25.0
+RET-1224,ORD-5122,P104,Breathable Cotton T-Shirt,Apparel,Changed Mind,Didn't like how it looked on me.,1,2026-06-14,25.0
+RET-1225,ORD-5152,P103,Ceramic Coffee Mug Set,Home & Kitchen,Color Mismatch,Color is far lighter than shown in photos.,1,2026-08-29,34.5
+RET-1226,ORD-5290,P104,Breathable Cotton T-Shirt,Apparel,Wrong Size,Sleeves are way too loose.,3,2026-06-02,25.0
+RET-1227,ORD-5398,P101,UltraFit Running Shoes,Apparel,Wrong Size,"Tight around the toes, very uncomfortable.",2,2026-07-07,120.0
+RET-1228,ORD-5326,P105,Smart Fitness Tracker,Electronics,Wrong Item,Received older gen model instead of latest.,1,2026-06-29,89.99
+RET-1229,ORD-5050,P103,Ceramic Coffee Mug Set,Home & Kitchen,Damaged Item,Handle was snapped off inside the box.,3,2026-08-20,34.5
+RET-1230,ORD-5018,P101,UltraFit Running Shoes,Apparel,Poor Quality,Sole started peeling off after two days.,2,2026-07-27,120.0
+RET-1231,ORD-5168,P102,Wireless Noise-Canceling Headphones,Electronics,Defective,Right earbud stopped working on day 3.,2,2026-07-08,199.99
+RET-1232,ORD-5403,P102,Wireless Noise-Canceling Headphones,Electronics,Delivery Issue,Box arrived completely crushed.,2,2026-06-17,199.99
+RET-1233,ORD-5132,P103,Ceramic Coffee Mug Set,Home & Kitchen,Color Mismatch,Color is far lighter than shown in photos.,3,2026-06-22,34.5
+RET-1234,ORD-5412,P104,Breathable Cotton T-Shirt,Apparel,Wrong Size,Sleeves are way too loose.,1,2026-07-14,25.0
+RET-1235,ORD-5441,P101,UltraFit Running Shoes,Apparel,Wrong Size,Sizing is completely off. Order a size up.,2,2026-06-29,120.0
+RET-1236,ORD-5405,P104,Breathable Cotton T-Shirt,Apparel,Wrong Size,Sleeves are way too loose.,1,2026-06-12,25.0
+RET-1237,ORD-5189,P103,Ceramic Coffee Mug Set,Home & Kitchen,Damaged Item,Two mugs arrived broken in pieces.,2,2026-07-29,34.5
+RET-1238,ORD-5482,P103,Ceramic Coffee Mug Set,Home & Kitchen,Damaged Item,"Inadequate bubble wrap, shattered product.",1,2026-08-21,34.5
+RET-1239,ORD-5318,P102,Wireless Noise-Canceling Headphones,Electronics,Defective,Won't charge even with original cable.,3,2026-06-04,199.99
+RET-1240,ORD-5114,P105,Smart Fitness Tracker,Electronics,Wrong Item,Received older gen model instead of latest.,2,2026-08-18,89.99
+RET-1241,ORD-5210,P104,Breathable Cotton T-Shirt,Apparel,Wrong Size,Sleeves are way too loose.,1,2026-08-23,25.0
+RET-1242,ORD-5253,P101,UltraFit Running Shoes,Apparel,Wrong Size,"Runs way too small, couldn't fit my feet in.",1,2026-07-09,120.0
+RET-1243,ORD-5233,P102,Wireless Noise-Canceling Headphones,Electronics,Delivery Issue,Box arrived completely crushed.,1,2026-07-20,199.99
+RET-1244,ORD-5381,P105,Smart Fitness Tracker,Electronics,Defective,App refuses to sync with Android phones.,2,2026-08-15,89.99
+RET-1245,ORD-5316,P104,Breathable Cotton T-Shirt,Apparel,Poor Quality,Shrank two sizes after the first wash.,1,2026-08-02,25.0
+RET-1246,ORD-5190,P103,Ceramic Coffee Mug Set,Home & Kitchen,Damaged Item,Two mugs arrived broken in pieces.,1,2026-08-28,34.5
+RET-1247,ORD-5051,P104,Breathable Cotton T-Shirt,Apparel,Color Mismatch,"Ordered black, received dark grey.",4,2026-07-17,25.0
+RET-1248,ORD-5204,P103,Ceramic Coffee Mug Set,Home & Kitchen,Color Mismatch,Color is far lighter than shown in photos.,1,2026-06-08,34.5
+RET-1249,ORD-5340,P101,UltraFit Running Shoes,Apparel,Wrong Size,"Tight around the toes, very uncomfortable.",1,2026-06-12,120.0
+RET-1250,ORD-5403,P105,Smart Fitness Tracker,Electronics,Defective,Heart rate sensor gives wildly incorrect readings.,1,2026-06-07,89.99
